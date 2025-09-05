@@ -1,5 +1,5 @@
 ## Hi there 👋 I'm Nahuel, from Argentina.
-🌱 I’m currently learning BackEnd development using Java SpringBoot framework.
+🌱 I’m currently learning Back-end development using Java SpringBoot framework.
 📫 How to reach me: qsnahuel@gmail.com
 <!--
 **nahueqs/nahueqs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
