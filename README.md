@@ -1,5 +1,6 @@
 ## Hi there 👋 I'm Nahuel, from Argentina.
-🌱 I’m currently learning Back-end development using Java SpringBoot framework.
+🌱 I’m a Full Stack Developer and Information Systems student focused on building clean, scalable apps
+with Java (Spring Boot 3) and React.
 📫 How to reach me: qsnahuel@gmail.com
 <!--
 **nahueqs/nahueqs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
